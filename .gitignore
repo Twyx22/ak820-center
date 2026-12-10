@@ -17,6 +17,10 @@
 
 # build artifacts
 app/build/
+packaging/src/
+packaging/pkg/
+packaging/*.pkg.tar.zst
+packaging/*.tar.gz
 out/
 tools/ak820ctl
 tools/tftdesc
