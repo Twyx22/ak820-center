@@ -2,7 +2,7 @@
 # Native Linux configuration app for the AJAZZ AK820 Pro keyboard.
 # Works locally (cd packaging && makepkg -si) and on the AUR.
 pkgname=ak820-center
-pkgver=1.0.1
+pkgver=1.0.2
 pkgrel=1
 pkgdesc="Native Linux configuration app for the AJAZZ AK820 Pro keyboard (lighting, remap, RGB, macros, TFT)"
 arch=('x86_64')
