@@ -12,7 +12,7 @@ depends=('qt6-base' 'hidapi')
 makedepends=('cmake' 'gcc')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/Twyx22/ak820-center/archive/refs/tags/v$pkgver.tar.gz"
         "icon.png::https://raw.githubusercontent.com/Twyx22/ak820-center/6a0722bed8dcc6d98710ce7d6dd84f053cef2b70/packaging/icon.png")
-sha256sums=('07691a3c3b9d3fc048a2ac59f6b9f549241543ea9d0e3d082107bec6ccfbc5b5'
+sha256sums=('38422e749cd5d1c47e34a5d7c482f0cc7e74150c1909f88be25271d0818109cc'
             'e964ba98b9dc20d0029f64874f06282f60ea57e76512b08ae5895dd28d527777')
 options=(!strip)
 
