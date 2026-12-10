@@ -8,6 +8,8 @@
 !/LICENSE
 !/PROTOCOL.md
 !/app/
+!/common/
+!/tests/
 !/tools/
 !/packaging/
 !/resources/
